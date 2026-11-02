@@ -1,6 +1,6 @@
 # Phos & Kin — language packs
 
-Quotes and greeting-card messages for the Phos & Kin app, written natively for each language. © Sustain Digital.
+Quotes and greeting-card messages for the Phos & Kin app, written natively for each language. © Small Light Studios.
 
 | Path | What |
 |---|---|
