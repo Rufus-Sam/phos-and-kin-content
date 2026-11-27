@@ -1,0 +1,136 @@
+{
+ "tracks": [
+  {
+   "id": "remember-the-time",
+   "title": "Remember the time",
+   "mood": "warm",
+   "version": 1,
+   "file": "music/remember-the-time-1.m4p",
+   "size": 1459597,
+   "sha256": "006e8d06ed181cf34cbbc2bdc2be11690ab6a398ace9eaf02cd3056d3ec507b8",
+   "seconds": 90,
+   "source_sha256": "c674a3ba5d26725707c25dfeeabc9a33a7d621a7e417c17d7f041a7b11173b2b"
+  },
+  {
+   "id": "the-road-we-travelled",
+   "title": "The road we travelled",
+   "mood": "warm",
+   "version": 1,
+   "file": "music/the-road-we-travelled-1.m4p",
+   "size": 1470276,
+   "sha256": "e6aa53a6d1c7de56b726cc4a3841d5744bed1d047f06519e969ee2636306826a",
+   "seconds": 90,
+   "source_sha256": "9408b857b51a385ef46687d51261ab2cf0153d0852fe1ba691678dddd2d9e55a"
+  },
+  {
+   "id": "sweet-you",
+   "title": "Sweet you",
+   "mood": "warm",
+   "version": 1,
+   "file": "music/sweet-you-1.m4p",
+   "size": 1491522,
+   "sha256": "9bd25c991f63da4cfc4fcab9da69cf333797dbd7b77da1b97a59ec611c167dcc",
+   "seconds": 90,
+   "source_sha256": "dc5408a5f9e73935fd7a30aecbf9071c9800193f57edc3a19a6b45a16fa47688"
+  },
+  {
+   "id": "sweet-sun",
+   "title": "Sweet sun",
+   "mood": "joyful",
+   "version": 1,
+   "file": "music/sweet-sun-1.m4p",
+   "size": 1541121,
+   "sha256": "39b473dc0997e0277a997b4e5fd10624a63fd23dcb3f4c746729c74a057d7b77",
+   "seconds": 90,
+   "source_sha256": "51cb9c463aace4e6e7f2e52844b91a03ff9ec7fb9bd9a0e44b63a95dcb858ec6"
+  },
+  {
+   "id": "yippee",
+   "title": "Yippee",
+   "mood": "joyful",
+   "version": 1,
+   "file": "music/yippee-1.m4p",
+   "size": 1515223,
+   "sha256": "ada51e92e16dd8fc815a400f3e7b2ef680fdfb1aef3edc89a1c1a12130fb2f49",
+   "seconds": 90,
+   "source_sha256": "c8d5857035f20b25a1f002648f2a7347e2e5eda1bce466100261065698c0406a"
+  },
+  {
+   "id": "picnic",
+   "title": "Go to the picnic",
+   "mood": "joyful",
+   "version": 1,
+   "file": "music/picnic-1.m4p",
+   "size": 1505458,
+   "sha256": "8d28ba58197506173b03cac61668f4cb2dd025cd8cc3c389e11311fe1cbd0330",
+   "seconds": 90,
+   "source_sha256": "f53e5192a90c3d8ccfb6421f7d4d18764bc87e9efdb84ed09d2c132855f49de1"
+  },
+  {
+   "id": "snow-cakes",
+   "title": "Snow cakes with friends",
+   "mood": "festive",
+   "version": 1,
+   "file": "music/snow-cakes-1.m4p",
+   "size": 1482200,
+   "sha256": "de7c8e837dc73bfbff7864a9ce4bd5b8ef7565efa029d73920ed13243a9527c0",
+   "seconds": 90,
+   "source_sha256": "fb2106daf1b10aaf22322d070316b5d654bf5c24582b2d26fbf786d5c60d5904"
+  },
+  {
+   "id": "winter-chillwave",
+   "title": "Winter chillwave",
+   "mood": "festive",
+   "version": 1,
+   "file": "music/winter-chillwave-1.m4p",
+   "size": 1480860,
+   "sha256": "7249279780f9a50a68b364a56df66b08d55c87f641f075d29c7cba32d4332aa1",
+   "seconds": 90,
+   "source_sha256": "a7dd0c8edff8df832dbbd32481977ff3883cca27a5256d079cc81b5b421451e0"
+  },
+  {
+   "id": "auld-lang-syne",
+   "title": "Auld Lang Syne",
+   "mood": "festive",
+   "version": 1,
+   "file": "music/auld-lang-syne-1.m4p",
+   "size": 1462322,
+   "sha256": "d95ff59dba87c66f2ee9211b7e544158e5ad70ce0c1ddb0ebff61312483c4694",
+   "seconds": 90,
+   "source_sha256": "b9ff07358a3961a2ebbfa45d7ff13d76e77f7fe8941767930cd4e271884bf33c"
+  },
+  {
+   "id": "cliff-road",
+   "title": "Cliff road",
+   "mood": "calm",
+   "version": 1,
+   "file": "music/cliff-road-1.m4p",
+   "size": 1491555,
+   "sha256": "3edd9d5b3cfaab00843b111a82feb8e15f79666ef9b3e44b63d6ee715d8b7f5e",
+   "seconds": 88,
+   "source_sha256": "88dbc2a8ff49ea7f664811da9c089edc975b406ff18e50596625762551a15e79"
+  },
+  {
+   "id": "dormir",
+   "title": "Soft sleep",
+   "mood": "calm",
+   "version": 1,
+   "file": "music/dormir-1.m4p",
+   "size": 1465252,
+   "sha256": "8f0cdf6de7688f92c583069473998729b83105ce56ae4a4200795fba6d1acda4",
+   "seconds": 90,
+   "source_sha256": "48bfc9098cb050c534982e3f2b5f596bf73a34f820f6e2a84e155c54532c51f3"
+  },
+  {
+   "id": "gymnopedie",
+   "title": "Gymnop\u00e9die No. 1",
+   "mood": "calm",
+   "version": 1,
+   "file": "music/gymnopedie-1.m4p",
+   "size": 1961568,
+   "sha256": "fd5005bcbc619f721e1c0706b5d97168ba018c49b8e05c9f1ad3ae39aad393be",
+   "seconds": 120,
+   "source_sha256": "262bf966819f67e6f400ea3c43e23267398ce32e265db2015948c70b2ee21fd7"
+  }
+ ]
+}
